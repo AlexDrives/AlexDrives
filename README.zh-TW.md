@@ -1,37 +1,43 @@
 <h1 align="center">你好，我是劉俊豪 · Junhao (Alex) Liu 👋</h1>
 
-<h3 align="center">具身智能 · Real2Sim 與物理世界表徵 · VLA · 機器人學習</h3>
+<h3 align="center">具身智能 · 空間推理與 Real2Sim · VLA · 機器人學習</h3>
 
 <p align="center">
   <a href="README.md">English</a> | <a href="README.zh-CN.md">简体中文</a> | <strong>繁體中文</strong>
 </p>
 
 <p align="center">
+  <a href="https://alexdrives.github.io/robotwin-clean2clutter/"><img src="https://img.shields.io/badge/CCC_2027_論文主頁-robotwin--clean2clutter-0284C7?style=for-the-badge&logo=readthedocs&logoColor=white" alt="CCC 2027 論文主頁" /></a>
   <a href="https://portfolio-rouge-three-eznvbawdug.vercel.app/"><img src="https://img.shields.io/badge/個人主頁-junhao.liu-111111?style=for-the-badge&logo=vercel&logoColor=white" alt="個人主頁" /></a>
+  <a href="https://alexdrives.github.io/"><img src="https://img.shields.io/badge/項目主頁-alexdrives.github.io-1F2937?style=for-the-badge&logo=githubpages&logoColor=white" alt="項目主頁" /></a>
   <a href="mailto:whichAlex@sjtu.edu.cn"><img src="https://img.shields.io/badge/郵箱-whichAlex%40sjtu.edu.cn-2B2B2B?style=for-the-badge&logo=gmail&logoColor=white" alt="郵箱" /></a>
   <a href="https://portfolio-rouge-three-eznvbawdug.vercel.app/Junhao_Liu_CV_ZH.pdf"><img src="https://img.shields.io/badge/中文簡歷-PDF-444444?style=for-the-badge&logo=readthedocs&logoColor=white" alt="中文簡歷 PDF" /></a>
   <a href="https://alexdrives.github.io/literally-me/"><img src="https://img.shields.io/badge/彩蛋主頁-literally--me-0E7490?style=for-the-badge&logo=githubpages&logoColor=white" alt="literally-me 彩蛋主頁" /></a>
 </p>
+
+> 📄 **最新在投論文（CCC 2027 匿名評審中）**：*From Clean Demos to Cluttered Scenes: Training and Benchmarking a Bimanual VLA on RoboTwin 2.0* — **[論文項目主頁 (`alexdrives.github.io/robotwin-clean2clutter/`)](https://alexdrives.github.io/robotwin-clean2clutter/)** · **[匿名論文 PDF](https://alexdrives.github.io/robotwin-clean2clutter/paper/main_control_8p_noauthor.pdf)** · **[全部項目主頁匯總 (`alexdrives.github.io`)](https://alexdrives.github.io/)**
 
 ---
 
 ### 關於我
 
 🎓 **上海交通大學 · 智能感知工程專業** 本科在讀（自動化與感知學院，2027 屆 · 大三專業核心均分 `89.5/100`，《智能感知系統設計與實踐》`100/100` 全班 `1/38`）  
-🔬 **ABB Robotics · 環境推理研發實習生** — 構建 **Real2Sim** 資產與場景生成流程、受 CAD 裝配啟發的 **Port–Mate** 場景表徵，以及融合幾何求解與 **Critic** 物理反饋的 **LLM/VLM** 智能體*（持續研發與論文衝刺中）*  
+🔬 **ABB Robotics · 環境推理研發實習生** — 構建 **Real2Sim** 資產與場景生成流程、受 CAD 裝配啟發的 **Port–Mate** 空間推理表徵，以及融合幾何求解與 **Critic** 物理反饋的 **LLM/VLM** 智能體*（持續研發與論文衝刺中）*  
 🤖 曾任 **協創數據技術（ShareTronic） · 機器人演算法實習生** — 負責 `NVIDIA Isaac Lab / Sim` 中 **宇樹 Go2** 四足機器人強化學習視覺導航（`NavRL`）、`ROS2` 實機部署排障與 `VGGT` 第一視角人形導航數據預研  
-🧭 **核心關注**：如何將**顯式三維幾何/物理約束**與**可擴展機器人學習**連接起來——打通可驗證的 Real2Sim 仿真數據引擎與真機 **VLA 後訓練及 System-2/1 協同執行**  
-📬 正在尋找 **2027 秋季博士（PhD）/ 研究型深造與科研合作機會**（具身智能、機器人學習、Real2Sim2Real、世界模型）  
+🧭 **核心關注**：如何將**顯式三維幾何/物理約束**與**可擴展機器人學習**連接起來——打通可驗證的 Real2Sim 仿真數據引擎與真機 **VLA 後訓練、實證評測及 System-2/1 協同執行**  
+📬 正在尋找 **2027 秋季博士（PhD）/ 研究型深造與科研合作機會**（具身智能、空間推理、Real2Sim2Real、Agentic Robotics）  
 
 ---
 
 ## 代表性研究與系統實踐
 
+- 📄 **[From Clean Demos to Cluttered Scenes: Training and Benchmarking a Bimanual VLA on RoboTwin 2.0](https://alexdrives.github.io/robotwin-clean2clutter/)** *（`Team fbfyfbf` · CCC 2027 在投論文 · [論文主頁](https://alexdrives.github.io/robotwin-clean2clutter/) · [匿名論文 PDF](https://alexdrives.github.io/robotwin-clean2clutter/paper/main_control_8p_noauthor.pdf)）* — 形式化完全基於 2,500 條乾淨示範微調的 6B `LingBot-VLA 2.0` 閉環雙臂控制器，並在 **8,000 條本地評測軌跡** 上系統審計雜亂場景泛化表現（官方複測 `82.22%` C2C / `57.26%` C2R；80-ep 校準 `83.00%` / `58.68%`）。同場景配對隔離出 Stage-2 帶來 **+7.21 pp** C2R 淨提升（95% CI `[3.15, 11.31]`），並定量揭示 10-episode 短窗口 `+6.73 pp` 偏高偏差與 `47.2%` 種子錯配問題。
 - 🏆 **[螞蟻靈波具身大模型挑戰賽（`LingBot-VLA 2.0 6B`）](https://github.com/AlexDrives/lingbot-competiton-fbfyfbf)** — 發起組建五人本科生團隊 `fbfyfbf`。初賽在 RoboTwin 2.0 五十項雙臂仿真任務中位列 **第 6 / 1,855 隊**（官方複測 Clean `82.22%` / Randomized `57.26%`；定位統計量分位數偏移缺陷，設計保相傅立葉頻域增強與嚴格配對符號檢驗評測）。**48 小時松靈 Cobot Magic 雙臂真機決賽獲優勝獎**：主導現場遙操與 `200 Hz` 零跳變 DAgger 接管數採管線（`646` 條高質量示範），參與不停機流式訓練與 16 GB 顯卡上的 **Training-time / 異步實時動作分塊（RTC）** 推理，以及基於 DeepSeek 的 **System-2 長程清掃子任務調度 Harness** + `20.5 萬`參數腕部抓取檢測 CNN（留出集準確率 `99.8%`）與第三輪數據漂移復盤。
-- 🧩 **[環境推理與 Real2Sim 場景構建 @ ABB Robotics](https://portfolio-rouge-three-eznvbawdug.vercel.app/#experience/abb)** *（持續研發與論文衝刺階段，內部技術細節暫不公開）* — 研發自動化 **Real2Sim** 資產與場景生成流程、受機械 CAD 裝配啟發的 **Port–Mate** 功能場景表徵，以及結合幾何求解與物理 **Critic** 迭代反饋的 **LLM/VLM** 智能體，並探索 Agent 輔助的仿真測試框架（Simulation Harness）。
+- 🧩 **[環境推理與 Real2Sim 場景構建 @ ABB Robotics](https://portfolio-rouge-three-eznvbawdug.vercel.app/#experience/abb)** *（持續研發與論文衝刺階段，內部技術細節暫不公開）* — 研發自動化 **Real2Sim** 資產與場景生成流程、受機械 CAD 裝配啟發的 **Port–Mate** 空間推理場景表徵，以及結合幾何求解與物理 **Critic** 迭代反饋的 **LLM/VLM** 智能體，並探索 Agent 輔助的仿真測試框架（Simulation Harness）。
 - 🐕 **[四足強化學習視覺導航與 Sim2Real 排障 @ ShareTronic](https://portfolio-rouge-three-eznvbawdug.vercel.app/#experience/sharetronic)** — 將無人機 `NavRL` 框架跨本體遷移適配至 `NVIDIA Isaac Lab` 中的 12 自由度 **Unitree Go2** 四足機器狗，通過步態獎勵塑形與延遲/噪聲域隨機化抑制側身行走；在機載 `ROS2` 外場聯調中定位移動目標局部佔據柵格更新延遲根因，並預研基於 `VGGT + DINO` 的第一視角人類行走三維軌跡提取。
 - 🧬 **[RNA-GCP-VQVAE](https://github.com/AlexDrives/RNA-GCP-VQVAE)** — 基於 $SE(3)$ 等變幾何深度學習將蛋白質 `GCP-VQVAE` 擴展至 **RNA 三維主鏈離散表徵與重建**：搭建 `RNAsolo / cd-hit-est (c80) → HDF5` 同源劃分管線、6 二面角與局部剛體特徵，以及軌跡級 **FAPE** 監督的 **AlphaFold2 風格 IPA 結構解碼器**（座標 MAE `1.08 Å` · TM-score `0.79`）。
 - 🎲 **[機械臂自主骰子感知與高速堆疊系統](https://github.com/AlexDrives/Dice-detection-and-auto-stacking-with-OpenMV-and-OpenCV)** — 獨立打通鏡頭畸變校正、單幀 27 枚高密骰子分割識別、450+ 點對單應性+二次殘差誤差補償（平均誤差 `0.740 mm`）與四自由度吸盤臂閉環控制（**26 秒連疊 6 枚 · 全班第 1 / 38**） · ♠️ **[Kuhn Poker：自博弈 RL vs. CFR](https://github.com/AlexDrives/kuhn_poker-exp)** — 在 PyTorch 中診斷樸素自博弈 REINFORCE 的策略振盪機理，並與 OpenSpiel `CFR / CFR+` 的可剝削度收斂行為做定量對照。
+- 📡 **[Hardware Hackathon Radar · 硬體黑客松雷達](https://alexdrives.github.io/hardware-hackathon-radar/)** *（[GitHub](https://github.com/AlexDrives/hardware-hackathon-radar) · [在線應用](https://alexdrives.github.io/hardware-hackathon-radar/)）* — 面向全球創客與 AI 研究助手的開源中英雙語硬體/機器人黑客松索引，收錄 **33+ 活躍賽事**，提供結構化 JSON 知識庫與 CI 自動校驗。
 
 ---
 
@@ -78,7 +84,7 @@
 
 ## 🏀 籃球、硬體黑客松與吉他
 
-- **硬體黑客松**：最近很上頭在極限時間裡把真機搭起來，正在籌備下一場硬體黑客松。
+- **硬體黑客松**：最近很上頭在極限時間裡把真機搭起來，開源了 **[Hardware Hackathon Radar](https://alexdrives.github.io/hardware-hackathon-radar/)**（收錄全球 `33+` 場硬體黑客松），也正籌備下一場線下製造。
 - **籃球**：平時喜歡打球，**Cade Cunningham** 球迷。
 - **吉他與音樂**：平時彈電吉他，常聽藍調（Blues）和前衛搖滾，尤其喜歡 **Stevie Ray Vaughan**、**Pink Floyd** 和 **King Crimson**。
 

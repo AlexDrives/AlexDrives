@@ -1,37 +1,43 @@
 <h1 align="center">Hi, I'm Junhao (Alex) Liu · 刘俊豪 👋</h1>
 
-<h3 align="center">Embodied AI · Real2Sim & World Representations · VLA · Robot Learning</h3>
+<h3 align="center">Embodied AI · Spatial Reasoning & Real2Sim · VLA · Robot Learning</h3>
 
 <p align="center">
   <strong>English</strong> | <a href="README.zh-CN.md">简体中文</a> | <a href="README.zh-TW.md">繁體中文</a>
 </p>
 
 <p align="center">
+  <a href="https://alexdrives.github.io/robotwin-clean2clutter/"><img src="https://img.shields.io/badge/CCC_2027_Paper-robotwin--clean2clutter-0284C7?style=for-the-badge&logo=readthedocs&logoColor=white" alt="CCC 2027 Paper" /></a>
   <a href="https://portfolio-rouge-three-eznvbawdug.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-junhao.liu-111111?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://alexdrives.github.io/"><img src="https://img.shields.io/badge/Project_Pages-alexdrives.github.io-1F2937?style=for-the-badge&logo=githubpages&logoColor=white" alt="Project Pages" /></a>
   <a href="mailto:whichAlex@sjtu.edu.cn"><img src="https://img.shields.io/badge/Email-whichAlex%40sjtu.edu.cn-2B2B2B?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://portfolio-rouge-three-eznvbawdug.vercel.app/Junhao_Liu_CV.pdf"><img src="https://img.shields.io/badge/CV-PDF-444444?style=for-the-badge&logo=readthedocs&logoColor=white" alt="CV PDF" /></a>
   <a href="https://alexdrives.github.io/literally-me/"><img src="https://img.shields.io/badge/Easter_Egg-literally--me-0E7490?style=for-the-badge&logo=githubpages&logoColor=white" alt="literally-me Easter Egg" /></a>
 </p>
+
+> 📄 **Latest Manuscript (CCC 2027 Under Review)**: *From Clean Demos to Cluttered Scenes: Training and Benchmarking a Bimanual VLA on RoboTwin 2.0* — **[Project Page (`alexdrives.github.io/robotwin-clean2clutter/`)](https://alexdrives.github.io/robotwin-clean2clutter/)** · **[Anonymous Paper PDF](https://alexdrives.github.io/robotwin-clean2clutter/paper/main_control_8p_noauthor.pdf)** · **[All Project Pages (`alexdrives.github.io`)](https://alexdrives.github.io/)**
 
 ---
 
 ### About Me
 
 🎓 **B.E. in Intelligent Perception Engineering** @ **Shanghai Jiao Tong University** *(Class of 2027 · Junior Major GPA `89.5/100`, Perception Systems `100/100` Rank `1/38`)*  
-🔬 **Environment Reasoning R&D Intern** @ **ABB Robotics** — building **Real2Sim** asset and scene-generation pipelines, CAD-inspired **Port–Mate** scene representations, and **LLM/VLM + geometric-solver & Critic** simulation agents *(ongoing R&D · paper in preparation)*  
+🔬 **Environment Reasoning R&D Intern** @ **ABB Robotics** — building **Real2Sim** asset and scene-generation pipelines, CAD-inspired **Port–Mate** spatial reasoning representations, and **LLM/VLM + geometric-solver & Critic** simulation agents *(ongoing R&D · paper in preparation)*  
 🤖 Previously **Robotics Algorithm Intern** @ **ShareTronic** — quadruped RL visual navigation (`NavRL` in `NVIDIA Isaac Lab / Sim`), `ROS2` sim-to-real diagnostics on **Unitree Go2**, and `VGGT` egocentric navigation data R&D  
-🧭 **Research Thesis**: Bridging **explicit 3D geometric/physical constraints** with **scalable robot learning** — from verifiable Real2Sim scene harnesses to real-robot **VLA post-training & System-2/1 execution**  
-📬 Seeking **2027 Fall PhD / Research Graduate Opportunities** in Embodied AI, Robot Learning, Real2Sim2Real & Physical World Models  
+🧭 **Research Thesis**: Bridging **explicit 3D geometric/physical constraints** with **scalable robot learning** — from verifiable Real2Sim scene harnesses to real-robot **VLA post-training, empirical auditing & System-2/1 execution**  
+📬 Seeking **2027 Fall PhD / Research Graduate Opportunities** in Embodied AI, Spatial Reasoning, Real2Sim2Real & Agentic Robotics  
 
 ---
 
 ## Research & Systems Highlights
 
+- 📄 **[From Clean Demos to Cluttered Scenes: Training and Benchmarking a Bimanual VLA on RoboTwin 2.0](https://alexdrives.github.io/robotwin-clean2clutter/)** *(`Team fbfyfbf` · Manuscript Under Review at CCC 2027 · [Project Page](https://alexdrives.github.io/robotwin-clean2clutter/) · [Anonymous PDF](https://alexdrives.github.io/robotwin-clean2clutter/paper/main_control_8p_noauthor.pdf))* — Formalized the 6B `LingBot-VLA 2.0` closed-loop bimanual controller trained strictly on 2,500 clean demonstrations and evaluated transfer across **8,000 local rollouts** (`82.22%` C2C / `57.26%` C2R organizer retest; `83.00%` / `58.68%` 80-ep calibration). Scene-locked pairing isolates a **+7.21 pp** Stage-2 C2R gain (95% CI `[3.15, 11.31]`), while revealing `+6.73 pp` 10-episode C2R selection bias and `47.2%` episode-index seed mismatch.
 - 🏆 **[Ant LingBot Embodied AI Challenge (`LingBot-VLA 2.0 6B`)](https://github.com/AlexDrives/lingbot-competiton-fbfyfbf)** — Initiated our 5-undergrad team (`fbfyfbf`). Ranked **6th / 1,855** in RoboTwin 2.0 50-task simulation prelims (`82.22%` clean / `57.26%` randomized; resolved action-quantile shift, built phase-preserving Fourier augmentation & paired sign-test eval). Earned the **Finals Excellence Award** in the **48-hour AgileX Cobot Magic bimanual real-robot hackathon**: led teleop & zero-jerk `200 Hz` DAgger takeover pipelines (`646` demos), co-built streaming multi-GPU training + **train-time / async Real-Time Chunking (RTC)** on a 16 GB GPU, and co-developed a DeepSeek **System-2 subtask harness** + `205k`-param wrist grasp CNN (`99.8%` held-out accuracy) with a full Round-3 data-drift post-mortem.
-- 🧩 **[Environment Reasoning & Real2Sim @ ABB Robotics](https://portfolio-rouge-three-eznvbawdug.vercel.app/#experience/abb)** *(ongoing R&D · paper in preparation; technical details withheld)* — Developing automated **Real2Sim** asset and scene-generation pipelines, CAD-inspired **Port–Mate** functional scene representations, and **LLM/VLM + geometric-solver** agents with iterative **Critic** verification for physical feasibility, scene consistency, and agent-assisted simulation harnesses.
+- 🧩 **[Environment Reasoning & Real2Sim @ ABB Robotics](https://portfolio-rouge-three-eznvbawdug.vercel.app/#experience/abb)** *(ongoing R&D · paper in preparation; technical details withheld)* — Developing automated **Real2Sim** asset and scene-generation pipelines, CAD-inspired **Port–Mate** spatial reasoning representations, and **LLM/VLM + geometric-solver** agents with iterative **Critic** verification for physical feasibility, scene consistency, and agent-assisted simulation harnesses.
 - 🐕 **[Quadruped RL Navigation & Sim2Real Diagnostics @ ShareTronic](https://portfolio-rouge-three-eznvbawdug.vercel.app/#experience/sharetronic)** — Migrated and adapted UAV `NavRL` to a 12-DoF **Unitree Go2** in `NVIDIA Isaac Lab`, suppressed crab-walking via gait-aware reward shaping & domain randomization, isolated real-robot dynamic-obstacle lag to `ROS2` occupancy-map updates, and prototyped `VGGT + DINO` egocentric human walking trajectory extraction.
 - 🧬 **[RNA-GCP-VQVAE](https://github.com/AlexDrives/RNA-GCP-VQVAE)** — $SE(3)$-equivariant geometric representation learning extending protein `GCP-VQVAE` to **RNA 3D backbone tokenization & reconstruction**: homology-controlled `RNAsolo / cd-hit-est (c80) → HDF5` pipeline, 6-torsion dihedral frames, and an **AlphaFold2-style IPA decoder** under trajectory-level **FAPE** supervision (`1.08 Å` MAE · `0.79` TM-score).
 - 🎲 **[Autonomous Robotic Dice Stacking](https://github.com/AlexDrives/Dice-detection-and-auto-stacking-with-OpenMV-and-OpenCV)** — End-to-end lens undistortion, dense 27-dice single-view perception, homography + quadratic-residual calibration (`450+` pairs, `0.740 mm` mean error), and 4-DOF suction-arm execution (**6 dice in 26s · Rank 1 / 38** at SJTU) · ♠️ **[Kuhn Poker: Self-Play RL vs. CFR](https://github.com/AlexDrives/kuhn_poker-exp)** — Diagnosed policy oscillation in PyTorch self-play REINFORCE against OpenSpiel `CFR / CFR+` exploitability convergence.
+- 📡 **[Hardware Hackathon Radar](https://alexdrives.github.io/hardware-hackathon-radar/)** *([GitHub](https://github.com/AlexDrives/hardware-hackathon-radar) · [Live App](https://alexdrives.github.io/hardware-hackathon-radar/))* — Bilingual (`EN / 中文`) searchable tracker & schema-verified JSON knowledge base covering **33+ global hardware, robotics, and embodied HMI hackathons** with automated CI verification for makers and AI agents.
 
 ---
 
@@ -78,7 +84,7 @@
 
 ## 🏀 Basketball, Hardware Hackathons & Music
 
-- **Hardware Hackathons**: Lately into building things under tight 48-hour clocks — currently prepping for an upcoming hardware hackathon.
+- **Hardware Hackathons**: Lately into building things under tight 48-hour clocks — built **[Hardware Hackathon Radar](https://alexdrives.github.io/hardware-hackathon-radar/)** (`33+` global events) while prepping for upcoming builds.
 - **Basketball**: Hoop in my free time and big **Cade Cunningham** fan.
 - **Guitar**: Play electric guitar and listen to a lot of blues and progressive rock — especially **Stevie Ray Vaughan**, **Pink Floyd**, and **King Crimson**.
 
