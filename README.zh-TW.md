@@ -1,29 +1,38 @@
-<h1 align="center">你好，我是劉俊豪 · Junhao (Alex) Liu 👋</h1>
+<h1 align="center">劉俊豪 · Junhao (Alex) Liu</h1>
 
-<h3 align="center">具身智能 · 空間推理與 Real2Sim · VLA · 機器人學習</h3>
+<p align="center"><strong>具身智能 · 空間推理與 Real2Sim · VLA · 機器人學習</strong></p>
 
 <p align="center">
   <a href="README.md">English</a> | <a href="README.zh-CN.md">简体中文</a> | <strong>繁體中文</strong>
 </p>
 
 <p align="center">
-  <a href="https://alexdrives.github.io/robotwin-clean2clutter/"><img src="https://img.shields.io/badge/CCC_2027_論文主頁-robotwin--clean2clutter-0284C7?style=for-the-badge&logo=readthedocs&logoColor=white" alt="CCC 2027 論文主頁" /></a>
-  <a href="https://portfolio-rouge-three-eznvbawdug.vercel.app/"><img src="https://img.shields.io/badge/個人主頁-junhao.liu-111111?style=for-the-badge&logo=vercel&logoColor=white" alt="個人主頁" /></a>
-  <a href="https://alexdrives.github.io/"><img src="https://img.shields.io/badge/項目主頁-alexdrives.github.io-1F2937?style=for-the-badge&logo=githubpages&logoColor=white" alt="項目主頁" /></a>
-  <a href="mailto:whichAlex@sjtu.edu.cn"><img src="https://img.shields.io/badge/郵箱-whichAlex%40sjtu.edu.cn-2B2B2B?style=for-the-badge&logo=gmail&logoColor=white" alt="郵箱" /></a>
-  <a href="https://portfolio-rouge-three-eznvbawdug.vercel.app/Junhao_Liu_CV_ZH.pdf"><img src="https://img.shields.io/badge/中文簡歷-PDF-444444?style=for-the-badge&logo=readthedocs&logoColor=white" alt="中文簡歷 PDF" /></a>
-  <a href="https://alexdrives.github.io/literally-me/"><img src="https://img.shields.io/badge/彩蛋主頁-literally--me-0E7490?style=for-the-badge&logo=githubpages&logoColor=white" alt="literally-me 彩蛋主頁" /></a>
+  <a href="https://alexdrives.github.io/robotwin-clean2clutter/"><img src="assets/paper.svg" height="34" alt="CCC 2027 論文" title="CCC 2027 論文" /></a>
+  <a href="https://portfolio-rouge-three-eznvbawdug.vercel.app/"><img src="assets/portfolio.svg" height="34" alt="作品集" title="作品集" /></a>
+  <a href="https://alexdrives.github.io/"><img src="assets/projects.svg" height="34" alt="專案目錄" title="專案目錄" /></a>
+  <a href="https://www.agensi.io/skills/hackathon-radar-scout"><img src="assets/scout.svg" height="34" alt="黑客松雷達" title="黑客松雷達" /></a>
+  <a href="https://portfolio-rouge-three-eznvbawdug.vercel.app/Junhao_Liu_CV_ZH.pdf"><img src="assets/cv.svg" height="34" alt="中文履歷 (PDF)" title="中文履歷 (PDF)" /></a>
+  <a href="mailto:whichAlex@sjtu.edu.cn"><img src="assets/email.svg" height="34" alt="聯絡我" title="聯絡我" /></a>
 </p>
 
-> 📄 **最新在投論文（CCC 2027 匿名評審中）**：*From Clean Demos to Cluttered Scenes: Training and Benchmarking a Bimanual VLA on RoboTwin 2.0* — **[論文項目主頁 (`alexdrives.github.io/robotwin-clean2clutter/`)](https://alexdrives.github.io/robotwin-clean2clutter/)** · **[開源代碼與數據 (`GitHub`)](https://github.com/AlexDrives/robotwin-clean2clutter)** · **[匿名論文 PDF](https://alexdrives.github.io/robotwin-clean2clutter/paper/main_control_8p_noauthor.pdf)** · **[全部項目主頁匯總 (`alexdrives.github.io`)](https://alexdrives.github.io/)**
+### [From Clean Demos to Cluttered Scenes](https://alexdrives.github.io/robotwin-clean2clutter/)
 
-### 📡 [Hackathon Radar Scout](https://www.agensi.io/skills/hackathon-radar-scout) · 免費 Agent 技能
+**CCC 2027 · 審稿中** &nbsp; · &nbsp; *Training and Benchmarking a Bimanual VLA on RoboTwin 2.0*
 
-每次組隊參賽，我都想先弄清三件事。我們能報名嗎？什麼時候截止？旅費誰出？我做了 Scout，讓 AI 助理查閱主辦單位的公告，標明來源、查核日期和仍待確認的條件。
+[論文主頁](https://alexdrives.github.io/robotwin-clean2clutter/) · [程式碼與資料](https://github.com/AlexDrives/robotwin-clean2clutter) · [匿名論文 PDF](https://alexdrives.github.io/robotwin-clean2clutter/paper/main_control_8p_noauthor.pdf)
 
-> “我在中國讀大學。未來 90 天有哪些機器人或 AI 黑客松開放我報名？請列出截止日和旅費補助，附上官方來源和查核日期。”
+### [Hackathon Radar Scout](https://www.agensi.io/skills/hackathon-radar-scout) · 免費 Agent 技能
+
+報名黑客松之前，我想先弄清三件事。能不能報名？哪天截止？旅費誰出？我做了 Scout，讓 AI 助理查閱主辦單位的公告，列出來源、查核日期和待確認的條件。
 
 **[在 Agensi 免費使用](https://www.agensi.io/skills/hackathon-radar-scout)** · [硬體、機器人與 XR](https://alexdrives.github.io/hardware-hackathon-radar/) · [軟體與 AI](https://github.com/AlexDrives/software-ai-hackathon-radar)
+
+<details>
+<summary>試試這樣問</summary>
+
+> “我在中國讀大學。未來 90 天我能報名哪些機器人或 AI 黑客松？請列出截止日和旅費補助，附上官方來源和查核日期。”
+
+</details>
 
 ---
 
@@ -50,42 +59,21 @@
 
 ## 技術棧
 
-### 編程語言
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![C](https://img.shields.io/badge/C-283593?style=for-the-badge&logo=c&logoColor=white)
-![MATLAB](https://img.shields.io/badge/MATLAB-B8450F?style=for-the-badge&logoColor=white)
+**編程語言**
 
-### 具身智能、物理仿真與機器人
-![NVIDIA Isaac Sim](https://img.shields.io/badge/NVIDIA_Isaac_Sim_%2F_Lab-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
-![OmniGibson](https://img.shields.io/badge/OmniGibson-1F2937?style=for-the-badge&logoColor=white)
-![ROS2](https://img.shields.io/badge/ROS2-22314E?style=for-the-badge&logo=ros&logoColor=white)
-![VLA](https://img.shields.io/badge/VLA_Post--Training_%26_RTC-D97706?style=for-the-badge&logoColor=white)
-![Real2Sim](https://img.shields.io/badge/Real2Sim_%26_OpenUSD-0F766E?style=for-the-badge&logoColor=white)
-![RoboTwin](https://img.shields.io/badge/RoboTwin_2.0-334155?style=for-the-badge&logoColor=white)
-![Unitree Go2](https://img.shields.io/badge/Unitree_Go2-111827?style=for-the-badge&logoColor=white)
-![Cobot Magic](https://img.shields.io/badge/Cobot_Magic_Dual--Arm-374151?style=for-the-badge&logoColor=white)
+Python · C++ · C · MATLAB
 
-### 三維視覺、深度學習與智能體
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![SE(3) & 3D Vision](https://img.shields.io/badge/SE(3)_%26_Affordance_Vision-2563EB?style=for-the-badge&logoColor=white)
-![VGGT & DINOv2](https://img.shields.io/badge/VGGT_%2F_DINOv2-0284C7?style=for-the-badge&logoColor=white)
-![OpenSpiel](https://img.shields.io/badge/OpenSpiel_%2F_CFR-4F46E5?style=for-the-badge&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![HDF5](https://img.shields.io/badge/HDF5-003B57?style=for-the-badge&logoColor=white)
+**具身智能、物理仿真與機器人**
 
-### 建模、異構算力與硬體工作流
-![CUDA & ROCm](https://img.shields.io/badge/CUDA_%2F_AMD_ROCm-15803D?style=for-the-badge&logo=nvidia&logoColor=white)
-![Slurm](https://img.shields.io/badge/Slurm_HPC-0369A1?style=for-the-badge&logoColor=white)
-![Blender](https://img.shields.io/badge/Blender-E87D0D?style=for-the-badge&logo=blender&logoColor=white)
-![SolidWorks](https://img.shields.io/badge/SolidWorks_%2F_FreeCAD-B91C1C?style=for-the-badge&logoColor=white)
-![STM32 / ARM](https://img.shields.io/badge/STM32_%2F_ARM-03234B?style=for-the-badge&logo=arm&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white)
+NVIDIA Isaac Sim / Lab · OmniGibson · ROS2 · VLA Post-Training & RTC · Real2Sim & OpenUSD · RoboTwin · Unitree Go2 · Cobot Magic
+
+**三維視覺、深度學習與智能體**
+
+PyTorch · OpenCV · LangGraph · SE(3) & Affordance Vision · VGGT & DINOv2 · OpenSpiel / CFR · NumPy · HDF5
+
+**建模、異構算力與硬體工作流**
+
+CUDA & ROCm · Slurm · Blender · SolidWorks / FreeCAD · STM32 / ARM · Linux · Docker · Git · LaTeX
 
 ---
 
@@ -94,10 +82,6 @@
 - **硬體黑客松** — 我喜歡在 48 小時內和隊友把想法做成實體裝置，尤其是原型第一次動起來的那一刻。
 - **籃球**：平時喜歡打球，**Cade Cunningham** 球迷。
 - **吉他與音樂**：平時彈電吉他，常聽藍調（Blues）和前衛搖滾，尤其喜歡 **Stevie Ray Vaughan**、**Pink Floyd** 和 **King Crimson**。
-
-![Hardware Hackathons](https://img.shields.io/badge/Hardware_Hackathons-111827?style=for-the-badge&logoColor=white)
-![Cade Cunningham](https://img.shields.io/badge/Basketball_%C2%B7_Cade_Cunningham-1D4ED8?style=for-the-badge&logoColor=white)
-![Electric Guitar](https://img.shields.io/badge/Guitar_%C2%B7_SRV_%2F_Pink_Floyd_%2F_King_Crimson-92400E?style=for-the-badge&logoColor=white)
 
 ---
 

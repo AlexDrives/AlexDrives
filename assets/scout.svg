@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="85" height="34" viewBox="0 0 85 34">
+  <title>Scout</title>
+  <rect width="85" height="34" rx="8" fill="#056a65"/>
+  <g transform="translate(11 9) scale(.8)" fill="none" stroke="white" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round">
+    <circle cx="10" cy="10" r="8"/><circle cx="10" cy="10" r="4"/><path d="M10 10l6-6"/><circle cx="7" cy="13" r="1" fill="white"/>
+  </g>
+  <text x="34" y="21.5" fill="white" font-family="Arial, sans-serif" font-size="13" font-weight="600">Scout</text>
+</svg>

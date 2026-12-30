@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="67" height="34" viewBox="0 0 67 34">
+  <title>CV</title>
+  <rect width="67" height="34" rx="8" fill="#a2373a"/>
+  <g transform="translate(11 9) scale(.8)" fill="none" stroke="white" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M10 2v11m-4-4 4 4 4-4M3 13v4h14v-4"/>
+  </g>
+  <text x="34" y="21.5" fill="white" font-family="Arial, sans-serif" font-size="13" font-weight="600">CV</text>
+</svg>
