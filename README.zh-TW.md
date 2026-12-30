@@ -17,6 +17,14 @@
 
 > 📄 **最新在投論文（CCC 2027 匿名評審中）**：*From Clean Demos to Cluttered Scenes: Training and Benchmarking a Bimanual VLA on RoboTwin 2.0* — **[論文項目主頁 (`alexdrives.github.io/robotwin-clean2clutter/`)](https://alexdrives.github.io/robotwin-clean2clutter/)** · **[開源代碼與數據 (`GitHub`)](https://github.com/AlexDrives/robotwin-clean2clutter)** · **[匿名論文 PDF](https://alexdrives.github.io/robotwin-clean2clutter/paper/main_control_8p_noauthor.pdf)** · **[全部項目主頁匯總 (`alexdrives.github.io`)](https://alexdrives.github.io/)**
 
+### 📡 [Hackathon Radar Scout](https://www.agensi.io/skills/hackathon-radar-scout) · 免費 Agent 技能
+
+每次組隊參賽，我都想先弄清三件事。我們能報名嗎？什麼時候截止？旅費誰出？我做了 Scout，讓 AI 助理查閱主辦單位的公告，標明來源、查核日期和仍待確認的條件。
+
+> “我在中國讀大學。未來 90 天有哪些機器人或 AI 黑客松開放我報名？請列出截止日和旅費補助，附上官方來源和查核日期。”
+
+**[在 Agensi 免費使用](https://www.agensi.io/skills/hackathon-radar-scout)** · [硬體、機器人與 XR](https://alexdrives.github.io/hardware-hackathon-radar/) · [軟體與 AI](https://github.com/AlexDrives/software-ai-hackathon-radar)
+
 ---
 
 ### 關於我
@@ -37,7 +45,6 @@
 - 🐕 **[四足強化學習視覺導航與 Sim2Real 排障 @ ShareTronic](https://portfolio-rouge-three-eznvbawdug.vercel.app/#experience/sharetronic)** — 將無人機 `NavRL` 框架跨本體遷移適配至 `NVIDIA Isaac Lab` 中的 12 自由度 **Unitree Go2** 四足機器狗，通過步態獎勵塑形與延遲/噪聲域隨機化抑制側身行走；在機載 `ROS2` 外場聯調中定位移動目標局部佔據柵格更新延遲根因，並預研基於 `VGGT + DINO` 的第一視角人類行走三維軌跡提取。
 - 🧬 **[RNA-GCP-VQVAE](https://github.com/AlexDrives/RNA-GCP-VQVAE)** — 基於 $SE(3)$ 等變幾何深度學習將蛋白質 `GCP-VQVAE` 擴展至 **RNA 三維主鏈離散表徵與重建**：搭建 `RNAsolo / cd-hit-est (c80) → HDF5` 同源劃分管線、6 二面角與局部剛體特徵，以及軌跡級 **FAPE** 監督的 **AlphaFold2 風格 IPA 結構解碼器**（座標 MAE `1.08 Å` · TM-score `0.79`）。
 - 🎲 **[機械臂自主骰子感知與高速堆疊系統](https://github.com/AlexDrives/Dice-detection-and-auto-stacking-with-OpenMV-and-OpenCV)** — 獨立打通鏡頭畸變校正、單幀 27 枚高密骰子分割識別、450+ 點對單應性+二次殘差誤差補償（平均誤差 `0.740 mm`）與四自由度吸盤臂閉環控制（**26 秒連疊 6 枚 · 全班第 1 / 38**） · ♠️ **[Kuhn Poker：自博弈 RL vs. CFR](https://github.com/AlexDrives/kuhn_poker-exp)** — 在 PyTorch 中診斷樸素自博弈 REINFORCE 的策略振盪機理，並與 OpenSpiel `CFR / CFR+` 的可剝削度收斂行為做定量對照。
-- 📡 **[Hardware Hackathon Radar · 硬體黑客松雷達](https://alexdrives.github.io/hardware-hackathon-radar/)** *（[GitHub](https://github.com/AlexDrives/hardware-hackathon-radar) · [在線應用](https://alexdrives.github.io/hardware-hackathon-radar/)）* — 面向全球創客與 AI 研究助手的開源中英雙語硬體/機器人黑客松索引，收錄 **33+ 活躍賽事**，提供結構化 JSON 知識庫與 CI 自動校驗。
 
 ---
 
@@ -84,7 +91,7 @@
 
 ## 🏀 籃球、硬體黑客松與吉他
 
-- **硬體黑客松**：最近很上頭在極限時間裡把真機搭起來，開源了 **[Hardware Hackathon Radar](https://alexdrives.github.io/hardware-hackathon-radar/)**（收錄全球 `33+` 場硬體黑客松），也正籌備下一場線下製造。
+- **硬體黑客松** — 我喜歡在 48 小時內和隊友把想法做成實體裝置，尤其是原型第一次動起來的那一刻。
 - **籃球**：平時喜歡打球，**Cade Cunningham** 球迷。
 - **吉他與音樂**：平時彈電吉他，常聽藍調（Blues）和前衛搖滾，尤其喜歡 **Stevie Ray Vaughan**、**Pink Floyd** 和 **King Crimson**。
 

@@ -17,6 +17,14 @@
 
 > 📄 **Latest Manuscript (CCC 2027 Under Review)**: *From Clean Demos to Cluttered Scenes: Training and Benchmarking a Bimanual VLA on RoboTwin 2.0* — **[Project Page (`alexdrives.github.io/robotwin-clean2clutter/`)](https://alexdrives.github.io/robotwin-clean2clutter/)** · **[Code & Audits (`GitHub`)](https://github.com/AlexDrives/robotwin-clean2clutter)** · **[Anonymous Paper PDF](https://alexdrives.github.io/robotwin-clean2clutter/paper/main_control_8p_noauthor.pdf)** · **[All Project Pages (`alexdrives.github.io`)](https://alexdrives.github.io/)**
 
+### 📡 [Hackathon Radar Scout](https://www.agensi.io/skills/hackathon-radar-scout) · Free agent skill
+
+Can we apply? When does registration close? Who pays for travel? I built Scout to check the organizers’ rules, cite the answers and flag what’s still unclear.
+
+> “Find robotics or AI hackathons open to students in China in the next 90 days. Show application deadlines and travel grants with sources and dates checked.”
+
+**[Try Scout on Agensi](https://www.agensi.io/skills/hackathon-radar-scout)** · [Hardware, robotics & XR](https://alexdrives.github.io/hardware-hackathon-radar/) · [Software & AI](https://github.com/AlexDrives/software-ai-hackathon-radar)
+
 ---
 
 ### About Me
@@ -37,7 +45,6 @@
 - 🐕 **[Quadruped RL Navigation & Sim2Real Diagnostics @ ShareTronic](https://portfolio-rouge-three-eznvbawdug.vercel.app/#experience/sharetronic)** — Migrated and adapted UAV `NavRL` to a 12-DoF **Unitree Go2** in `NVIDIA Isaac Lab`, suppressed crab-walking via gait-aware reward shaping & domain randomization, isolated real-robot dynamic-obstacle lag to `ROS2` occupancy-map updates, and prototyped `VGGT + DINO` egocentric human walking trajectory extraction.
 - 🧬 **[RNA-GCP-VQVAE](https://github.com/AlexDrives/RNA-GCP-VQVAE)** — $SE(3)$-equivariant geometric representation learning extending protein `GCP-VQVAE` to **RNA 3D backbone tokenization & reconstruction**: homology-controlled `RNAsolo / cd-hit-est (c80) → HDF5` pipeline, 6-torsion dihedral frames, and an **AlphaFold2-style IPA decoder** under trajectory-level **FAPE** supervision (`1.08 Å` MAE · `0.79` TM-score).
 - 🎲 **[Autonomous Robotic Dice Stacking](https://github.com/AlexDrives/Dice-detection-and-auto-stacking-with-OpenMV-and-OpenCV)** — End-to-end lens undistortion, dense 27-dice single-view perception, homography + quadratic-residual calibration (`450+` pairs, `0.740 mm` mean error), and 4-DOF suction-arm execution (**6 dice in 26s · Rank 1 / 38** at SJTU) · ♠️ **[Kuhn Poker: Self-Play RL vs. CFR](https://github.com/AlexDrives/kuhn_poker-exp)** — Diagnosed policy oscillation in PyTorch self-play REINFORCE against OpenSpiel `CFR / CFR+` exploitability convergence.
-- 📡 **[Hardware Hackathon Radar](https://alexdrives.github.io/hardware-hackathon-radar/)** *([GitHub](https://github.com/AlexDrives/hardware-hackathon-radar) · [Live App](https://alexdrives.github.io/hardware-hackathon-radar/))* — Bilingual (`EN / 中文`) searchable tracker & schema-verified JSON knowledge base covering **33+ global hardware, robotics, and embodied HMI hackathons** with automated CI verification for makers and AI agents.
 
 ---
 
@@ -84,7 +91,7 @@
 
 ## 🏀 Basketball, Hardware Hackathons & Music
 
-- **Hardware Hackathons**: Lately into building things under tight 48-hour clocks — built **[Hardware Hackathon Radar](https://alexdrives.github.io/hardware-hackathon-radar/)** (`33+` global events) while prepping for upcoming builds.
+- **Hardware Hackathons** — I love the moment a prototype finally moves under its own power, especially with a few hours left on a 48-hour clock.
 - **Basketball**: Hoop in my free time and big **Cade Cunningham** fan.
 - **Guitar**: Play electric guitar and listen to a lot of blues and progressive rock — especially **Stevie Ray Vaughan**, **Pink Floyd**, and **King Crimson**.
 
